@@ -5,8 +5,6 @@
 
 🎓 **B.E. Computer Science** @ Dr. Mahalingam College of Engineering, Pollachi (2028)
 
-🔭 Currently contributing to **GSSoC 2026** — AI/Agents Track
-
 🌱 Learning **DSA, System Design, and AI Engineering**
 
 🏆 **AWS AI Practitioner** | Google Skills Arcade | Top 15,000 — Google Big Code Challenge
