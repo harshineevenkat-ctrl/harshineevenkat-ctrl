@@ -33,4 +33,4 @@
 ---
 
 📫 **Reach me:** harshinee.venkat@gmail.com  
-💼 **LinkedIn:** 💼 **LinkedIn:** [Harshinee Venkatasubramaniyan](https://www.linkedin.com/in/harshinee-venkatasubramaniyan-8353b7379)v
+💼 **LinkedIn:** [Harshinee Venkatasubramaniyan](https://www.linkedin.com/in/harshinee-venkatasubramaniyan-8353b7379)v
